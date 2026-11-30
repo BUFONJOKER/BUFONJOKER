@@ -11,6 +11,7 @@
 | **ai-product-launch-intelligence-agent** | AI Product Launch Intelligence Agent | A production-grade, multi-agent AI platform that analyzes product launches using coordinated agents for competitor insights, market sentiment, and performance metrics—built with LangGraph, FastAPI, and Next.js with real-time streaming and persistent intelligence. | Completed | [View Project](https://github.com/BUFONJOKER/ai-product-launch-intelligence-agent) |
 | **multi-agent-corporate-governance-document-analytics-engine** | Multi-Agent Corporate Governance & Document Analytics Engine | An enterprise multi-agent AI platform powered by LangGraph that automates document analysis, verification, and reporting across financial, legal, and compliance data. | In Progress | [View Project](https://github.com/BUFONJOKER/multi-agent-corporate-governance-document-analytics-engine) |
 | **study-notes-manager** | Study Notes Manager | An AI-powered app for creating, updating, deleting, and reading notes, with quiz generation based on note content. | In Progress | [View Project](https://github.com/BUFONJOKER/study-notes-manager) |
+| **courtroom-ai** | Courtroom AI | A virtual courtroom simulation platform that uses LLMs and agents to analyze legal documents, generate case summaries, and simulate courtroom proceedings. | In Progress | [View Project](https://github.com/BUFONJOKER/courtroom-ai) |
 
 ---
 
